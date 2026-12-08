@@ -14,7 +14,7 @@ Open <http://localhost:8000>. Pushing to `main` deploys it through GitHub Pages.
 ## Keys
 
 - `/` focuses the filter, Escape leaves it
-- `j` `k` or arrows move between rows, `h` `l` between columns
+- `j` `k` or up/down arrows move between rows, `h` `l` or left/right arrows between columns
 - Enter opens the link
 
 ## Checks
@@ -24,3 +24,7 @@ npm ci
 npm run check   # tsc on the JSDoc types, prettier
 npm run lint    # eslint
 ```
+
+## Reference
+
+[docs/reference.md](docs/reference.md): file structure, features, data sources, caching, CI/CD and dependencies.
